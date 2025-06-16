@@ -5,7 +5,7 @@ Last weekend, I spent the entire day vibe-coding with the new Amazon Q CLI after
 
 Normally, my primary coding co-pilot is ChatGPT, but for this project, I decided to stick with Amazon Q CLI as my main AI programming partner.
 
-The game I chose to build is inspired by orbital dynamics, a topic I studied during my university years. I named it Initial State – EON-1 Orbital Mission. In this game, players are tasked with launching the EON-1 space colony into a stable orbit around a new host star. With no propulsion after launch, the only force at your disposal is gravity.You set the initial velocity with a single mouse drag (which is where the name _Initial State_ comes from) — from that moment on, it is all physics. Survive 10 in-game years without crashing into the star or drifting into deep space, and you win.
+The game I chose to build is inspired by orbital dynamics, a topic I studied during my university years. I named it Initial State – EON-1 Orbital Mission. In this game, players are tasked with launching the EON-1 space colony into a stable orbit around a new host star. With no propulsion after launch, the only force at your disposal is gravity.You set the initial velocity with a single mouse drag (which is where the name _Initial State_ comes from), from that moment on, it is all physics. Survive 10 in-game years without crashing into the star or drifting into deep space, and you win.
 
 ## Quick Setup
 
@@ -20,7 +20,7 @@ To begin, you will need an [Amazon Builder ID](https://community.aws/builderid?t
 ## Start Small — Build Iteratively
 One of the most effective strategies I learned was to start small and build iteratively.
 
-When prompting the AI, do not immediately ask for an entire end-to-end solution. Instead, begin with a simple, focused request — such as scaffolding a single feature. Use the AI to help you lay the foundation, and once that part is working, build on it step by step.
+When prompting the AI, do not immediately ask for an entire end-to-end solution. Instead, begin with a simple, focused request such as scaffolding a single feature. Use the AI to help you lay the foundation, and once that part is working, build on it step by step.
 
 If you go all-in with a big prompt expecting a complete, working solution, be prepared for unexpected bugs and the mental load of debugging something you didn not fully write yourself. That is where we often heard: “AI writes the code in 5 minutes, but you spend 5 hours debugging it.”
 
