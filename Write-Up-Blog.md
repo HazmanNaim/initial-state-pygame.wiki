@@ -166,7 +166,8 @@ After applying the improvements, the game finally worked as expected!
 
 *Figure: If the orbit is unstable or too slow, the colony crashes into the star and the mission fails.*
 
-![game4](https://github.com/user-attachments/assets/4b08c711-6e6b-427f-8426-03376e2e5df3)
+![gamee_success](https://github.com/user-attachments/assets/4fb12dc2-79f1-4ded-bf5f-61be85811bb7)
+
 
 *Figure: Survive 10 in-game years in stable orbit and you win the mission.*
 
