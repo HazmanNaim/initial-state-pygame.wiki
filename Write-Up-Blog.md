@@ -24,7 +24,7 @@ When prompting the AI, do not immediately ask for an entire end-to-end solution.
 
 If you go all-in with a big prompt expecting a complete, working solution, be prepared for unexpected bugs and the mental load of debugging something you didn not fully write yourself. That is where we often heard: “AI writes the code in 5 minutes, but you spend 5 hours debugging it.”
 
-So, treat the AI like a programming partner. Verify each step, build incrementally, and remember: it’s not replacing you — it is building with you.
+So, treat the AI like a programming partner. Verify each step, build incrementally, and remember: it is not replacing you but it is building with you.
 
 ## Outline First — Be Specific with Your Needs
 Before writing any code, I started by outlining everything I wanted the game to have. Just like in any good prompt engineering approach, specificity matters. Describe what you are building, the expected features, gameplay mechanics, and even how interactions should feel.
@@ -106,7 +106,7 @@ By clearly stating the core idea, constraints, and goals, the AI gave me a scaff
 
 ## AI-Generated Orbital Physics
 
-One of the most interesting things I see while working with Amazon Q CLI is its ability to translate Newtonian gravity — a fundamental physics concept — into functional, playable game logic.
+One of the most interesting things I see while working with Amazon Q CLI is its ability to translate Newtonian gravity, a fundamental physics concept into functional, playable game logic.
 
 ### Physics Used
 
