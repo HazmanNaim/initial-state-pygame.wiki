@@ -5,7 +5,7 @@ Last weekend, I spent the entire day vibe-coding with the new Amazon Q CLI after
 
 Normally, my primary coding co-pilot is ChatGPT, but for this project, I decided to stick with Amazon Q CLI as my main AI programming partner.
 
-The game I chose to build is inspired by orbital dynamics, a topic I studied during my Physics degree. I named it Initial State – EON-1 Orbital Mission. In this game, players are tasked with launching the EON-1 space colony into a stable orbit around a new host star. With no propulsion after launch, the only force at your disposal is gravity.You set the initial velocity with a single mouse drag (which is where the name _Initial State_ comes from) — from that moment on, it is all physics. Survive 10 in-game years without crashing into the star or drifting into deep space, and you win.
+The game I chose to build is inspired by orbital dynamics, a topic I studied during my university years. I named it Initial State – EON-1 Orbital Mission. In this game, players are tasked with launching the EON-1 space colony into a stable orbit around a new host star. With no propulsion after launch, the only force at your disposal is gravity.You set the initial velocity with a single mouse drag (which is where the name _Initial State_ comes from) — from that moment on, it is all physics. Survive 10 in-game years without crashing into the star or drifting into deep space, and you win.
 
 ## Quick Setup
 
@@ -134,7 +134,7 @@ self.vel = (self.vel[0] + ax * dt / SCALE, self.vel[1] + ay * dt / SCALE)
 self.pos = (self.pos[0] + self.vel[0] * dt / SCALE, self.pos[1] + self.vel[1] * dt / SCALE)
 ```
 
-This is a concept taught in entry-level physics, and it is really fascinating to see how an AI can implement it correctly. Beyond just vibe-coding, this project became an unexpected refresher on the physics I studied during my university years.
+This is a concept taught in entry-level physics, and it is really fascinating to see how an AI can implement it correctly. Beyond just vibe-coding, this project became an unexpected refresher on the topic which I studied before.
 
 ## Final Gameplay and Debugging Process
 
